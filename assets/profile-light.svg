@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 310" width="840" height="310" role="img" aria-label="Vinay Dighade developer profile card">
+  <title>Vinay Dighade — Senior Full-Stack &amp; Distributed Systems Engineer</title>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    .title { font-size: 12px; fill: #57606a; }
+    .user { font-size: 16px; font-weight: 700; fill: #0969da; }
+    .at { font-size: 16px; font-weight: 400; fill: #57606a; }
+    .host { font-size: 16px; font-weight: 700; fill: #1a7f37; }
+    .key { font-size: 13.5px; font-weight: 600; fill: #8250df; }
+    .sep { font-size: 13.5px; fill: #afb8c1; }
+    .val { font-size: 13.5px; fill: #24292f; }
+    .accent { font-size: 13.5px; fill: #0969da; }
+    .muted { font-size: 12px; fill: #57606a; }
+    .ascii-dim { font-size: 12px; fill: #8c959f; }
+    .green { fill: #1a7f37; }
+  </style>
+
+  <!-- Window Frame -->
+  <rect x="0.5" y="0.5" width="839" height="309" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Title Bar -->
+  <path d="M0.5 12.5 A12 12 0 0 1 12.5 0.5 H827.5 A12 12 0 0 1 839.5 12.5 V38 H0.5 Z" fill="#f6f8fa"/>
+  <line x1="0.5" y1="38" x2="839.5" y2="38" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Window Dots -->
+  <circle cx="22" cy="19" r="5.5" fill="#ff5f56" opacity="0.9"/>
+  <circle cx="40" cy="19" r="5.5" fill="#ffbd2e" opacity="0.9"/>
+  <circle cx="58" cy="19" r="5.5" fill="#27c93f" opacity="0.9"/>
+
+  <!-- Title Bar Label -->
+  <text x="420" y="23" text-anchor="middle" class="mono title">vinay@pune: ~</text>
+
+  <!-- Left Column: Geometric Monogram + Directory Tree -->
+  <g transform="translate(0, 0)">
+    <!-- Minimal VD Box Monogram -->
+    <rect x="52" y="64" width="146" height="92" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <path d="M78 86 L99 134 L120 86" fill="none" stroke="#0969da" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M136 86 V134 H153 C168 134 174 123 174 110 C174 97 168 86 153 86 Z" fill="none" stroke="#1a7f37" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Minimal Tree Motif -->
+    <text x="54" y="185" class="mono ascii-dim">~/workspace</text>
+    <text x="54" y="205" class="mono ascii-dim">├──</text>
+    <text x="82" y="205" class="mono val" style="font-size:12px;">iam-pipelines/</text>
+    <text x="54" y="224" class="mono ascii-dim">├──</text>
+    <text x="82" y="224" class="mono val" style="font-size:12px;">microservices/</text>
+    <text x="54" y="243" class="mono ascii-dim">└──</text>
+    <text x="82" y="243" class="mono accent" style="font-size:12px;">dirlite/</text>
+
+    <!-- Location & Status -->
+    <circle cx="59" cy="276" r="4" class="green"/>
+    <text x="70" y="280" class="mono muted">Pune, India · UTC+5:30</text>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="250" y1="58" x2="250" y2="286" stroke="#e6ebf1" stroke-width="1"/>
+
+  <!-- Right Column: Neofetch Readout -->
+  <text x="276" y="79" class="mono">
+    <tspan class="user">vinay</tspan><tspan class="at">@</tspan><tspan class="host">github</tspan>
+  </text>
+  <line x1="276" y1="90" x2="806" y2="90" stroke="#d0d7de" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <text x="276" y="118" class="mono key">role</text>
+  <text x="372" y="118" class="mono sep">:</text>
+  <text x="388" y="118" class="mono val">Senior Full-Stack &amp; Distributed Systems @ BNY</text>
+
+  <text x="276" y="144" class="mono key">focus</text>
+  <text x="372" y="144" class="mono sep">:</text>
+  <text x="388" y="144" class="mono val">8 yrs · Banking IAM, Batch &amp; Microservices</text>
+
+  <text x="276" y="170" class="mono key">building</text>
+  <text x="372" y="170" class="mono sep">:</text>
+  <text x="388" y="170" class="mono accent">DirLite</text>
+  <text x="451" y="170" class="mono muted">(Rust · Tauri v2 · Svelte 5 · SQLite)</text>
+
+  <text x="276" y="196" class="mono key">languages</text>
+  <text x="372" y="196" class="mono sep">:</text>
+  <text x="388" y="196" class="mono val">Java 21 · TypeScript · Rust · SQL</text>
+
+  <text x="276" y="222" class="mono key">stack</text>
+  <text x="372" y="222" class="mono sep">:</text>
+  <text x="388" y="222" class="mono val">Spring Boot 3 · Angular · Kafka · OpenShift · LDAP</text>
+
+  <text x="276" y="248" class="mono key">ethos</text>
+  <text x="372" y="248" class="mono sep">:</text>
+  <text x="388" y="248" class="mono val">Read-only by default. Dry-run before prod.</text>
+
+  <text x="276" y="274" class="mono key">links</text>
+  <text x="372" y="274" class="mono sep">:</text>
+  <text x="388" y="274" class="mono accent">linkedin.com/in/vinaydighade</text>
+
+  <!-- Subtle Palette Dots (Neofetch touch) -->
+  <g transform="translate(720, 274)">
+    <circle cx="0" cy="-4" r="4.5" fill="#afb8c1"/>
+    <circle cx="16" cy="-4" r="4.5" fill="#cf222e"/>
+    <circle cx="32" cy="-4" r="4.5" fill="#1a7f37"/>
+    <circle cx="48" cy="-4" r="4.5" fill="#9a6700"/>
+    <circle cx="64" cy="-4" r="4.5" fill="#0969da"/>
+    <circle cx="80" cy="-4" r="4.5" fill="#8250df"/>
+  </g>
+</svg>
