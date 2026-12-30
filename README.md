@@ -43,12 +43,10 @@ A fast, zero-clutter desktop LDAP &amp; Active Directory browser — built as a 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,angular,rust,kafka,kubernetes&theme=dark" />
-    <img alt="Tech stack icons" src="https://skillicons.dev/icons?i=java,spring,angular,rust,kafka,kubernetes&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,go,rust,kafka,rabbitmq,redis,mongodb,sqlite,angular,ts,svelte,tauri,docker,kubernetes,openshift,gitlab,git&perline=9&theme=dark" />
+    <img alt="Tech stack icons" src="https://skillicons.dev/icons?i=java,spring,go,rust,kafka,rabbitmq,redis,mongodb,sqlite,angular,ts,svelte,tauri,docker,kubernetes,openshift,gitlab,git&perline=9&theme=light" />
   </picture>
 </p>
-
-<p align="center"><sub>Java Full Stack · Microservices · REST APIs · Spring Batch · Spring Security · OpenShift · Active Directory · SQL</sub></p>
 
 ---
 
