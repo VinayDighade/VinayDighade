@@ -43,8 +43,8 @@ A fast, zero-clutter desktop LDAP &amp; Active Directory browser — built as a 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,go,rust,kafka,rabbitmq,redis,mongodb,sqlite,angular,ts,svelte,tauri,docker,kubernetes,openshift,gitlab,git&perline=9&theme=dark" />
-    <img alt="Tech stack icons" src="https://skillicons.dev/icons?i=java,spring,go,rust,kafka,rabbitmq,redis,mongodb,sqlite,angular,ts,svelte,tauri,docker,kubernetes,openshift,gitlab,git&perline=9&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cgo%2Crust%2Ckafka%2Crabbitmq%2Credis%2Cmongodb%2Csqlite%2Cangular%2Cts%2Csvelte%2Ctauri%2Cdocker%2Ckubernetes%2Copenshift%2Cgitlab%2Cgit&perline=9&theme=dark" />
+    <img alt="Tech stack icons" src="https://skillicons.dev/icons?i=java%2Cspring%2Cgo%2Crust%2Ckafka%2Crabbitmq%2Credis%2Cmongodb%2Csqlite%2Cangular%2Cts%2Csvelte%2Ctauri%2Cdocker%2Ckubernetes%2Copenshift%2Cgitlab%2Cgit&perline=9&theme=light" />
   </picture>
 </p>
 
